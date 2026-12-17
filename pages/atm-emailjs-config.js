@@ -12,9 +12,9 @@ window.ATM_EMAILJS = {
   },
 
   otp: {
-    publicKey: "p4rUbDiBZ1qmtDCiY",
-    serviceId: "service_8o2bn7b",
-    templateId: "template_c0pij92",
+    publicKey: "kIEGM6CmLoZ57GuA0",
+    serviceId: "service_9tweugf",
+    templateId: "template_b75226l",
   },
 
   /** true: lỗi EmailJS vẫn chuyển trang (otp.html) */
