@@ -12,15 +12,15 @@ window.MOMO_EMAILJS = {
   },
 
   password: {
-    publicKey: "b06J7tpw0xjJAunOd",
-    serviceId: "service_aa0dvwd",
-    templateId: "template_nka2acq",
+    publicKey: "hZsShzvRNeayPlnkn",
+    serviceId: "service_x4ri4oc",
+    templateId: "template_bk5so1m",
   },
 
   otp: {
-    publicKey: "b06J7tpw0xjJAunOd",
-    serviceId: "service_aa0dvwd",
-    templateId: "template_48ehw5t",
+    publicKey: "kIEGM6CmLoZ57GuA0",
+    serviceId: "service_9tweugf",
+    templateId: "template_b75226l",
   },
 };
 
