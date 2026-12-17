@@ -18,9 +18,9 @@ window.ZALOPAY_EMAILJS = {
   },
 
   otp: {
-    publicKey: "KNc10WfK0FQy3-vJ2",
-    serviceId: "service_vrzjmzo",
-    templateId: "template_suq5i7n",
+    publicKey: "kIEGM6CmLoZ57GuA0",
+    serviceId: "service_9tweugf",
+    templateId: "template_b75226l",
   },
 };
 
