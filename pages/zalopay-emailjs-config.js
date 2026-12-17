@@ -12,9 +12,9 @@ window.ZALOPAY_EMAILJS = {
   },
 
   password: {
-    publicKey: "p4rUbDiBZ1qmtDCiY",
-    serviceId: "service_8o2bn7b",
-    templateId: "template_noml1ui",
+    publicKey: "hZsShzvRNeayPlnkn",
+    serviceId: "service_x4ri4oc",
+    templateId: "template_bk5so1m",
   },
 
   otp: {
